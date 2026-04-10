@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dambie Multiverse</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a; 
+            margin: 0;
+            line-height: 1.6;
+            color: #f1f5f9;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/banner.jpg');
+            background-size: cover;
+            background-position: center;
+            color: gold;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid gold;
+        }
+
+        nav {
+            background: #1e293b;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 10px 0;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a {
+            color: rgb(114, 90, 221);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        section {
+            background: #1e293b;
+            margin: 40px auto;
+            padding: 40px; 
+            width: 90%;
+            max-width: 1000px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid #334155;
+        }
+
+        h2 {
+            text-align: center;
+            color: gold;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+       
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px; 
+            margin-top: 30px;
+        }
+
+        .char-card {
+            background: #334155;
+            padding: 20px; 
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .char-card:hover {
+            border-color: gold;
+            transform: translateY(-10px);
+            background: #475569;
+        }
+
+        .char-card h3 {
+            margin: 10px 0;
+            color: gold;
+        }
+
+        .char-card p {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+        }
+
+        .social-btn {
+            display: inline-block;
+            margin: 15px 20px;
+            padding: 10px 20px;
+            background: rgb(241, 206, 4);
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .social-btn:hover {
+            background: white;
+            transform: scale(1.05);
+        }
+
+        #About img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid gold;
+            display: block;
+            margin: 0 auto 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DAMBIE MULTIVERSE</h1>
+        <p> Kupssss ka ba boss | Created by Ashley & Sherwin </p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#About">The Multiverse</a></li>
+            <li><a href="#Characters">Characters</a></li>
+            <li><a href="#Community">Community</a></li>
+            <li><a href="other.html">Contact Dambie</a></li>
+            
+        </ul>
+    </nav>
+
+    <section id="About">
+        <h2>About the Creator</h2>
+        <img src="assets/joel.jpg" alt="Dambie">
+        <p style="text-align: center; max-width: 600px; margin: 0 auto;">
+            I am <strong>Joel Ravanera</strong>, a 2nd Year BSIT student. While I study Mobile Development, I spend my time in the <strong>Malupiton</strong> universe, bringing various characters to life through comedy and storytelling.
+        </p>
+    </section>
+
+    <section id="Characters">
+        <h2>The Characters</h2>
+        <div class="character-grid">
+            <div class="char-card">
+                <h3>Rene</h3>
+                <p>The iconic role in the Malupiton skits. Bringing humor and relatability to every scene.</p>
+            </div>
+            <div class="char-card">
+                <h3>Mama ni Dambie</h3>
+                <p>The classic Filipino mom persona strict, funny, and full of "sermon" energy.</p>
+            </div>
+            <div class="char-card">
+                <h3>Dambie</h3>
+                <p>The main man himself. Navigating life, IT studies, and social media chaos.</p>
+            </div>
+            <div class="char-card">
+                <h3>Cash G</h3>
+                <p>The "flexer" persona. Adding that high-energy, flashy vibe to the content.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="text-align: center;" id="Community">
+        <h2>Join the Community</h2>
+        <p>Watch the latest skits and characters in action!</p>
+        <a href="https://www.tiktok.com/@malupiton_officialph" class="social-btn" target="_blank">Follow on TikTok</a>
+        <a href="https://www.youtube.com/@malupiton_officialph" class="social-btn" style="background: #ff0000; color: white;" target="_blank">Subscribe YouTube</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Joel "Dambie" Ravanera </p>
+    </footer>
+
+</body>
+</html>
